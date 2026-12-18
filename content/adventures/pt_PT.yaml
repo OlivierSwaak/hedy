@@ -100,7 +100,7 @@ adventures:
                     ```
                 answer_code: |
                     ```
-                    animais {is} lion, zebra, flamingo
+                    animals {is} lion, zebra, flamingo
                     {print} Hello kids! Today we're going to the zoo!
                     favorite_animal {is} {ask} Which animal do you wanna go to today?
                     {add} favorite_animal {to_list} animals
@@ -112,26 +112,20 @@ adventures:
                     {print} Let's go to the animals {at} {random} now!
                     ```
             4:
-                story_text: |
-                    ### Exercício
-                    Copia o código de exemplo e completa-o, adicionando aspas no espaços vazios nas linhas 1 e 2.
-                    Os espaços vazios nas linhas 3 e 4 não devem ser substituídos por aspas, mas sim por um comando `{sleep}` e um `{clear}`. Consegues fazer isto resultar?
-
-                    ### Exercício 2
-                    Volta ao nível anterior e copia o código da tua história. Faz com que o código funcione neste nível, adicionando aspas nos sítios certos.
-                    Lembra-te: As variáveis na tua própria história devem estar fora das aspas. Tal como está na segunda linha do código de exemplo. Nessa linha, o nome da variável é colocado por fora das aspas.
                 example_code: |
                     ```
-                    nome {is} {ask} _ Qual é o seu nome? _
-                    {print} _ O personagem principal chama-se _ nome
-                    _
-                    _
-                    {print} nome _ vai agora caminhar na floresta _
-                    {print} nome _ está um pouco(a) assustado(a) _
+                    nome {is} {ask} 'Como te chamas?'
+                    {print}  'O(a) personagem principal chama-se ' nome
+                    {print} nome  ' vai passear na floresta'
+                    {print} nome ' tem um pouco de medo'
                     animais {is} 🦔, 🐿, 🦉, 🦇
-                    {print} _ Ele ouve o som de um _ animais {at} {random}
-                    {print} nome _ receia que é uma floresta assombrada _
+                    {print} 'Ele(a) ouve o ruído de um(a) ' animais {at} {random}
+                    {print} nome ' tem medo que esta floresta seja assombrada'
                     ```
+                story_text: |
+                    ### Exercício
+                    Recria esta história interativa!
+                    Não te esqueças de usar as aspas e corre o programa várias vezes para ver o que acontece.
             5:
                 story_text: |
                     Neste nível podes programar diferentes finais, o que irá tornar a tua história ainda mais divertida.
@@ -149,16 +143,18 @@ adventures:
                     Encontra uma forma de incluíres na tua história, pelo menos, 2 comandos `{if}` e `{else}`.
                     Podes fazê-lo com um final feliz e outro triste, mas podes também experimentar outras maneiras de incorporar os comandos.
                 example_code: "```\nnome {is} {ask} 'Quem está a andar na floresta?'\n{print} nome 'caminha pela floresta'\n{print} nome 'encontra um monstro'\nfim {is} {ask} 'Preferes um final bom ou mau?'\n{if} fim {is} bom {print} nome 'pega na espada e o monstro foge rapidamente'\n{else} {print} 'O monstro comeu' nome\n"
+                answer_code: |
+                    ```
+                    nome {is} {ask} 'Quem é o herói?'
+                    {print} 'Ó não, o avião está a cair, quem vai salvar-nos?'
+                    {print} "Olha quem está a voar, é o(a) " nome
+                    final {is} {ask} 'Vais salvar o avião ou destruí-lo?'
+                    {if} final {is} salvar {print} nome " aterrou o avião, ele salvou-nos!"
+                    {else} {print} "Ó não! " nome " está a destruir o avião, socorro!"
+                    ```
             6:
                 story_text: "Agora que podes usar `{elif}` podes criar uma história ainda mais interativa! Podes criar múltiplos personagens que tenham por exemplo, diferentes personalidades\n\n###Exercício\nCria a tua própria história com 3 ou mais opções usando o {elif}."
             8:
-                story_text: |
-                    Numa históra, alguém pode repetir palavras várias vezes. Por exemplo, quando gritam por ajuda ou cantam uma canção.
-                    Podes colocar estas repetições na tua história, neste nível, com o `{repeat}`.
-
-                    ### Exercício
-                    Adiciona repetição à tua própria história. Volta aos teus programas guardados, escolhe o teu programa da história de um nível anterior e
-                    procura uma linha contendo `{print}` e repete-a!
                 example_code: |
                     ```
                     {print} 'O príncipe continuava a gritar por ajuda'

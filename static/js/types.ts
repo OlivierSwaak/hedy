@@ -17,6 +17,9 @@ export interface Adventure {
   /** Example code for the introductory paragraph */
   example_code?: string;
 
+  /** The example program is hidden; it can only be run (in an iframe) to see its output */
+  output_only?: boolean;
+
   /** Image to go along with the tab (unused) */
   image?: string | null;
 
@@ -66,7 +69,12 @@ export interface ServerSaveInfo {
   /**
    * Submitted is false, true or undefined
    */
-  submitted?: boolean;
+  submitted?: boolean | null;
+
+  /**
+   * True when a teacher has unsubmitted (sent back) this program
+   */
+  unsubmitted?: boolean | null;
 
   /**
    * URL for this program if it is public
